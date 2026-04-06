@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:3100/index.html)",
+      "Bash(node:*)",
+      "Bash(pkill -f \"node index.js\")",
+      "Bash(curl -s http://localhost:3100/)",
+      "Bash(kill 1509)",
+      "Bash(curl -sv http://localhost:3100/)",
+      "Bash(curl -s http://localhost:3100/styles/app.css)",
+      "Bash(curl -s http://localhost:3100/app.js)",
+      "Bash(curl -sv http://localhost:3100/styles/app.css)",
+      "Bash(curl -sv http://localhost:3100/app.js)",
+      "Bash(curl -s http://localhost:3100/api/habits)",
+      "Bash(curl -s -X POST http://localhost:3100/api/habits -H 'Content-Type: application/json' -d '{\"name\":\"Exercise\",\"frequency\":\"daily\"}')",
+      "Bash(curl -s -X POST http://localhost:3100/api/habits -H 'Content-Type: application/json' -d '{\"name\":\"Reading\",\"frequency\":\"daily\"}')",
+      "Bash(curl -s -X POST http://localhost:3100/api/habits -H 'Content-Type: application/json' -d '{\"name\":\"Weekly Review\",\"frequency\":\"weekly\"}')",
+      "Bash(curl -s -X POST http://localhost:3100/api/habits -H 'Content-Type: application/json' -d '{\"name\":\"Monthly Goals\",\"frequency\":\"monthly\"}')",
+      "Bash(curl -s -X POST http://localhost:3100/api/habits -H 'Content-Type: application/json' -d '{\"name\":\"Meditation\",\"frequency\":\"daily\"}')",
+      "Bash(curl -s -X POST http://localhost:3100/api/export)",
+      "Bash(curl -s -X POST http://localhost:3100/api/habits/check -H 'Content-Type: application/json' -d '{\"habit_id\":\"c5e1c47d-aa57-4a7b-ac52-b3ee76b1e903\"}')"
+    ]
+  }
+}
