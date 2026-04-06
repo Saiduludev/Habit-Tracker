@@ -18,7 +18,10 @@
       "Bash(curl -s -X POST http://localhost:3100/api/habits -H 'Content-Type: application/json' -d '{\"name\":\"Monthly Goals\",\"frequency\":\"monthly\"}')",
       "Bash(curl -s -X POST http://localhost:3100/api/habits -H 'Content-Type: application/json' -d '{\"name\":\"Meditation\",\"frequency\":\"daily\"}')",
       "Bash(curl -s -X POST http://localhost:3100/api/export)",
-      "Bash(curl -s -X POST http://localhost:3100/api/habits/check -H 'Content-Type: application/json' -d '{\"habit_id\":\"c5e1c47d-aa57-4a7b-ac52-b3ee76b1e903\"}')"
+      "Bash(curl -s -X POST http://localhost:3100/api/habits/check -H 'Content-Type: application/json' -d '{\"habit_id\":\"c5e1c47d-aa57-4a7b-ac52-b3ee76b1e903\"}')",
+      "Bash(curl -s -X POST http://localhost:3100/api/habits -H \"Content-Type: application/json\" -d '{\"name\":\"Test Habit\",\"frequency\":\"daily\",\"icon\":\"🎯\",\"color\":\"#667eea\"}')",
+      "Bash(curl -s http://localhost:3100/api/weekly)",
+      "Bash(curl -s http://localhost:3100)"
     ]
   }
 }
